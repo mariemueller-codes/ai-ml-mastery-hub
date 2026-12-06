@@ -44,13 +44,13 @@ git clone https://github.com/0xKatie/ai-ml-mastery-hub.git
 cd ai-ml-mastery-hub
 
 # Create a virtual environment
-python -m venv venv
+python3 -m venv .venv
 
 # Activate it
 # On Windows:
 venv\Scripts\activate
 # On Mac/Linux:
-source venv/bin/activate
+source .venv/bin/activate
 
 # Install dependencies
 pip install -r requirements.txt
